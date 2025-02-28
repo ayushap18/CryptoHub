@@ -1,1 +1,2 @@
 - [ ] Task 294: optimize function 12
+- [ ] Task 28: optimize function 0
