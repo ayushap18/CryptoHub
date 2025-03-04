@@ -1,2 +1,3 @@
 Session 525: tested feature 15, result OK
 Session 275: tested feature 8, result OK
+Session 352: tested feature 16, result OK
