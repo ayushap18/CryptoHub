@@ -3,3 +3,4 @@
 - [ ] Task 86: optimize function 27
 - [ ] Task 859: optimize function 20
 - [ ] Task 346: optimize function 49
+- [ ] Task 309: optimize function 4
