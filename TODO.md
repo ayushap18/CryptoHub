@@ -6,3 +6,4 @@
 - [ ] Task 309: optimize function 4
 - [ ] Task 556: optimize function 47
 - [ ] Task 771: optimize function 1
+- [ ] Task 338: optimize function 30
