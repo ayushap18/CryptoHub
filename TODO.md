@@ -10,3 +10,4 @@
 - [ ] Task 76: optimize function 45
 - [ ] Task 816: optimize function 1
 - [ ] Task 417: optimize function 40
+- [ ] Task 573: optimize function 48
