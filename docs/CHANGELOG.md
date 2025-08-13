@@ -12,3 +12,4 @@
 - Update 31993: improved module 36
 - Update 12972: improved module 4
 - Update 30504: improved module 6
+- Update 4973: improved module 40
