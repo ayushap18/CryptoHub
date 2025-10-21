@@ -13,3 +13,4 @@
 - [ ] Task 573: optimize function 48
 - [ ] Task 421: optimize function 11
 - [ ] Task 235: optimize function 1
+- [ ] Task 817: optimize function 28
