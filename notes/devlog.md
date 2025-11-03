@@ -19,3 +19,4 @@ Session 816: tested feature 21, result OK
 Session 334: tested feature 25, result OK
 Session 103: tested feature 13, result OK
 Session 483: tested feature 5, result OK
+Session 688: tested feature 6, result OK
