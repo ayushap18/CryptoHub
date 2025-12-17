@@ -22,3 +22,4 @@ Session 483: tested feature 5, result OK
 Session 688: tested feature 6, result OK
 Session 25: tested feature 14, result OK
 Session 298: tested feature 12, result OK
+Session 157: tested feature 24, result OK
